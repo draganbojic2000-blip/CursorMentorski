@@ -1,2 +1,20 @@
 # Local Netlify folder
 .netlify
+
+# Zavisnosti i build
+node_modules/
+.next/
+dist/
+build/
+out/
+
+# Tajne i lokalna podesavanja
+.env
+.env.*
+!.env.example
+
+# Logovi i sistemski fajlovi
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
